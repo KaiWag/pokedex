@@ -1,0 +1,27 @@
+h1 {
+    color:blue;
+    text-align: center;
+}
+
+#pokemon-cards {
+    background-color: orange;
+}
+
+#title {
+    color: violet; 
+}
+
+#title-section {
+    text-decoration: aqua;
+    text-transform: capitalize;
+}
+
+.card {
+    margin: 10px;
+    border: 1px solid black;
+    padding: 5px 10px;
+}
+
+#title-section {
+    padding: 20px 50px 20px 50px;
+}
