@@ -59,6 +59,10 @@ for (const pokemon of pokemons) {
     card.appendChild(typeElem);
     card.appendChild(imageElem);
 
+    card.addEventListener("click", function(){
+        console.log("Das Pokemon "+pokemon.name+" wurde angeklickt");
+    });
+
     document.getElementById("pokemon-cards").appendChild(card);
 }
 
